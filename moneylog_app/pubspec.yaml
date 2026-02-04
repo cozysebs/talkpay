@@ -1,0 +1,52 @@
+name: moneylog_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+#  영랑추가
+  flutter_localizations:
+    sdk: flutter
+#    추가종료
+  cupertino_icons: ^1.0.8
+  table_calendar: ^3.0.9
+  http: ^1.1.0
+  shared_preferences: ^2.2.2
+  flutter_svg: ^2.0.10
+#  speech_to_text: ^7.3.0   ---> 기기 STT를 제거한다.
+  fl_chart: ^0.68.0
+# PCM 캡처/재생 + WS용 패키지
+  web_socket_channel: ^3.0.1
+  flutter_sound: ^9.15.54
+  permission_handler: ^11.4.0
+  # 스와이퍼
+  flutter_slidable: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+  fonts:
+    - family: GmarketSans
+      fonts:
+        - asset: fonts/GmarketSansTTFMedium.ttf
+        - asset: fonts/GmarketSansTTFBold.ttf
+          weight: 700
+        - asset: fonts/GmarketSansTTFLight.ttf
+          weight: 300
+    - family: Pretendard
+      fonts:
+        - asset: fonts/Pretendard-Medium.otf
+        - asset: fonts/Pretendard-Bold.otf
+          weight: 700
